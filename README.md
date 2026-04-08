@@ -46,7 +46,7 @@ Both strategies successfully improved Fizzy's initial negative trajectory, but y
 4. **Cash Flow Management:** Regardless of strategy, maintaining a positive balance between cash inflows and outflows remains a persistent challenge during aggressive scaling or deep price-cutting.
 
 ## 🎓 Author
-* **Khalil Gharssallah** (ID: 2430150037)
+* **Khalil Gharssallah** 
 * Master of Computer Engineering / Advanced Business Topics
 * Beykoz University
 
